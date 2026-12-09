@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tradeseocheck.com/sitemap.xml

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Roofer SEO Checkup: Is Your Business Showing Up on Google?</title>
+<meta name="description" content="Free 13-question SEO checkup for roofing businesses. Get a score out of 100 and a ranked list of fixes for your Google Business Profile, reviews and website.">
+<link rel="canonical" href="https://tradeseocheck.com/roofers/">
+<meta property="og:type" content="website"><meta property="og:title" content="Free Roofer SEO Checkup"><meta property="og:description" content="Find out what is holding your roofing business back on Google. 13 questions, instant score, ranked fixes."><meta property="og:url" content="https://tradeseocheck.com/roofers/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&display=swap">
+<style>
+:root{--bg:#F3F7F7;--ink:#12303A;--muted:#4D6770;--card:#FFFFFF;--line:#CFDDE0;--accent:#1F7A8C;--accent-ink:#FFFFFF;--good:#2E8B57;--mid:#D68A0C;--bad:#C8452F;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1B20;--ink:#E6F0F2;--muted:#9DB4BA;--card:#15272D;--line:#28404A;--accent:#5BC0D4;--accent-ink:#0E1B20;--good:#4FBF85;--mid:#F0A829;--bad:#EE7A63}}
+:root[data-theme="dark"]{--bg:#0E1B20;--ink:#E6F0F2;--muted:#9DB4BA;--card:#15272D;--line:#28404A;--accent:#5BC0D4;--accent-ink:#0E1B20;--good:#4FBF85;--mid:#F0A829;--bad:#EE7A63}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.08;font-weight:800;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:21px;margin:34px 0 4px;font-weight:600}
+.lede{color:var(--muted);margin:0 0 8px;max-width:56ch}
+.note{font-size:14px;color:var(--muted)}
+fieldset{border:1px solid var(--line);background:var(--card);border-radius:10px;margin:10px 0;padding:14px 14px 12px}
+legend{padding:0 6px;font-weight:600;max-width:100%}
+.help{font-size:14px;color:var(--muted);margin:2px 0 10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts label{flex:1 1 90px;position:relative}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:block;text-align:center;padding:9px 6px;border:1.5px solid var(--line);border-radius:8px;font-weight:600;font-size:15px}
+.opts input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.opts input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+button.go{margin-top:22px;width:100%;padding:15px;font:inherit;font-weight:800;font-size:18px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);cursor:pointer}
+button.go:focus-visible,button.alt:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button.alt{font:inherit;font-weight:600;padding:10px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;margin-right:8px}
+#err{color:var(--bad);font-weight:600;margin:10px 0 0;min-height:1.5em}
+#progress{font-size:14px;color:var(--muted);margin-top:8px}
+#result{display:none;margin-top:36px;border-top:3px solid var(--ink);padding-top:22px}
+.gauge{width:min(100%,360px);margin:0 auto;display:block}
+.gauge .track{stroke:var(--line)}
+.gauge .fill{transition:stroke-dashoffset 1.3s cubic-bezier(.2,.8,.2,1),stroke .3s}
+.gauge .needle{transform-origin:110px 110px;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.score{text-align:center;margin-top:-8px}
+.score b{font-size:56px;line-height:1;font-weight:800}
+.score div{font-size:20px;font-weight:600;margin-top:4px}
+.fix{border-left:5px solid var(--line);background:var(--card);padding:12px 14px;margin:12px 0;border-radius:0 10px 10px 0}
+.fix.p3{border-color:var(--bad)}.fix.p2{border-color:var(--mid)}.fix.p1{border-color:var(--accent)}
+.fix h3{margin:0 0 4px;font-size:17px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:4px}
+.fix p{margin:4px 0 0}
+.cta{margin-top:30px;padding:18px;border:1.5px dashed var(--line);border-radius:10px}
+@media (prefers-reduced-motion:reduce){.gauge .fill,.gauge .needle{transition:none}}
+@media print{.opts input:not(:checked)+span{display:none}button,#progress{display:none}body{background:#fff;color:#000}}
+.crumb{font-size:14px;margin:0 0 14px}.crumb a,.content a{color:var(--accent)}.content{margin-top:56px;border-top:3px solid var(--ink);padding-top:8px}.content h2{margin-top:30px}details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0;color:var(--muted)}@media print{.content{display:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="crumb"><a href="/">Trade SEO Check</a> › Roofers</p>
+<h1>Free Roofer SEO Checkup: Is Your Business Showing Up on Google?</h1>
+<p class="lede">Answer 13 quick questions about your Google listing, reviews and website. You’ll get a score out of 100 and a ranked list of what to fix first.</p>
+<p class="note">This is a self-check, so it’s only as accurate as your answers. Not sure about one? Choose “Not sure” and it counts as half.</p>
+
+<form id="f" novalidate></form>
+<p id="progress" aria-live="polite"></p>
+<button class="go" id="run" type="button">Check my score</button>
+<p id="err" role="alert"></p>
+
+<section id="result" aria-live="polite">
+  <svg class="gauge" viewBox="0 0 220 128" role="img" aria-label="Score gauge">
+    <path class="track" d="M20 110 A90 90 0 0 1 200 110" fill="none" stroke-width="16" stroke-linecap="round"/>
+    <path id="arc" class="fill" d="M20 110 A90 90 0 0 1 200 110" fill="none" stroke="var(--bad)" stroke-width="16" stroke-linecap="round" stroke-dasharray="282.74" stroke-dashoffset="282.74"/>
+    <g id="needle" class="needle" style="transform:rotate(-90deg)"><line x1="110" y1="110" x2="110" y2="42" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/></g>
+    <circle cx="110" cy="110" r="8" fill="var(--ink)"/>
+  </svg>
+  <div class="score"><b id="num">0</b><div id="band"></div></div>
+  <h2>Fix these first</h2>
+  <p class="help" id="fixsub"></p>
+  <div id="fixes"></div>
+  <div class="cta">
+    <p style="margin:0 0 10px"><b>Want help with the fixes?</b> Save or print this page and work through the list from the top. High-impact items move the needle most.</p>
+    <button class="alt" onclick="window.scrollTo({top:0,behavior:'smooth'})">Change my answers</button>
+  </div>
+</section>
+<section class="content">
+<h2>Why local SEO matters for roofers</h2>
+<p>Most roofing jobs start with a quick search on a phone, such as “roofer near me” or “roof leak repair in [your town]”. Google shows a map with three businesses first, and those three get most of the calls. Whether you appear there depends mainly on your Google Business Profile, your reviews, and how clearly your website says what you do and where you do it.</p>
+<h2>What this roofer SEO checkup looks at</h2>
+<p><b>Google Business Profile.</b> Is it claimed, in the right category, with accurate hours, a service area and real photos?</p>
+<p><b>Reviews.</b> How many you have, how recent they are, and whether you reply and ask for more.</p>
+<p><b>Your website.</b> Does each service have its own page, do titles and headings include your town, and is calling you easy on a phone?</p>
+<p><b>Directories.</b> Are your name, address and phone number the same everywhere you’re listed?</p>
+<h2>How to read your score</h2>
+<p><b>70 and above:</b> a strong foundation. Keep collecting reviews and add useful local pages.<br><b>40 to 69:</b> you’re visible, but gaps are likely costing you calls. Start with the high-impact fixes.<br><b>Under 40:</b> customers searching in your area are probably finding competitors first. The good news is that the biggest fixes are usually quick.</p>
+<h2>Roofer SEO questions</h2>
+<details><summary>Is the roofer SEO checkup really free?</summary><p>Yes. There’s nothing to sign up for. Answer the questions and see your score straight away.</p></details>
+<details><summary>Does it scan my website automatically?</summary><p>No. It’s a self-check based on your answers, so it’s only as accurate as they are. If you’re unsure, choose “Not sure” and that question counts as half.</p></details>
+<details><summary>How long does local SEO take to work for a roofer?</summary><p>Fixes to your Google Business Profile can make a difference within weeks. Website changes and reviews usually take a few months to show. Nobody can promise a specific ranking.</p></details>
+<details><summary>Do I need a separate page for each roofing service?</summary><p>Usually, yes. A page for roof repairs, another for flat roofs and so on lets each one match a specific search, which a single services page can’t do.</p></details>
+<details><summary>Should I include my town in my page titles?</summary><p>Yes. People search with a place name, so a title like “Roof repairs in Leeds” tells Google and customers exactly where you work.</p></details>
+<p style="margin-top:28px">Not a roofer? <a href="/">See all trade checkups</a>. More trades are on the way.</p>
+</section>
+</main>
+<script>
+var Q=[
+["Google Business Profile","Is your Google Business Profile claimed and verified?","Search your business name on Google Maps. If you can edit it, you’ve claimed it.",3,"Claim and verify your Google Business Profile","Without a verified profile you can’t appear properly in the map results that most people click for “roofer near me”. Search your business on Google Maps, choose “Claim this business” and follow the verification steps."],
+["Google Business Profile","Is your main category set to “Roofing contractor”, with extra categories added?","For example roof repair service, gutter cleaning service or chimney sweep.",2,"Set the right categories","Your main category tells Google what you are. Set it to Roofing contractor, then add every service you really offer as secondary categories."],
+["Google Business Profile","Are your service area and opening hours correct, including emergency hours?","",2,"Correct your service area and hours","List the towns you actually cover and your real hours. If you do 24-hour call-outs, say so. Wrong hours lose calls and reviews."],
+["Google Business Profile","Do you have 10 or more real photos of your work, van and team?","",1,"Add real photos","Upload at least 10 photos of jobs, your van and your team. Real photos build trust faster than stock images."],
+["Google Business Profile","Is your phone number and address identical on Google, your website and your social pages?","",2,"Make your details match everywhere","Use exactly the same business name, phone number and address on every site. Mismatches confuse Google about which business is yours."],
+["Reviews","Do you have 25 or more Google reviews, averaging 4.5 stars or better?","",3,"Build up your Google reviews","Reviews are one of the biggest factors in who shows up first. Aim for 25 or more, then keep adding a few every month."],
+["Reviews","Do you reply to your reviews, including the bad ones?","",1,"Reply to every review","Reply to each one within a few days. A calm answer to a bad review can win more customers than the review loses."],
+["Reviews","Do you ask every happy customer for a review?","For example by texting them your review link after the job.",2,"Ask for reviews after every job","Create your Google review link and text it to the customer before you leave the street. Most happy customers will do it if asked."],
+["Website","Does your website have a separate page for each main service?","For example roof repairs, flat roofs and guttering each on their own page.",3,"Give each service its own page","One page per service lets you rank for each search, like “flat roof repair”. A single “Services” page can’t do that."],
+["Website","Do your page titles and headings include your town or city?","For example “Roof repairs in Leeds”.",3,"Put your location in titles and headings","People search with a place name. Add your town to page titles and main headings so Google knows where you work."],
+["Website","Is your phone number tap-to-call at the top of every page, and does the site load fast on a phone?","",2,"Make calling easy on mobile","Most roofing searches come from phones in a hurry. Put a tap-to-call number at the top and make sure pages load in a few seconds."],
+["Website","Do you have a page for each area you serve?","",2,"Add area pages","Create a short, useful page for each town you cover, with real details like jobs done there. Avoid copying the same text with the town swapped."],
+["Directories","Are you listed with the same details on directories like Yelp, Yell, Checkatrade and Facebook?","",1,"List yourself on key directories","Add your business to the main directories for your country and trade, using the same name, address and phone each time."]
+];
+var f=document.getElementById("f"),h="",g="";
+Q.forEach(function(q,i){
+ if(q[0]!==g){g=q[0];h+="<h2>"+g+"</h2>"}
+ h+='<fieldset><legend>'+q[1]+'</legend>'+(q[2]?'<p class="help">'+q[2]+'</p>':'')+'<div class="opts">'+
+ [["1","Yes"],["0.5","Not sure"],["0","No"]].map(function(o){return '<label><input type="radio" name="q'+i+'" value="'+o[0]+'"><span>'+o[1]+'</span></label>'}).join("")+'</div></fieldset>'});
+f.innerHTML=h;
+function answered(){return Q.filter(function(q,i){return f.querySelector('input[name="q'+i+'"]:checked')}).length}
+function prog(){document.getElementById("progress").textContent=answered()+" of "+Q.length+" answered"}
+f.addEventListener("change",prog);prog();
+document.getElementById("run").onclick=function(){
+ var err=document.getElementById("err");err.textContent="";
+ for(var i=0;i<Q.length;i++){if(!f.querySelector('input[name="q'+i+'"]:checked')){
+  err.textContent="Please answer question "+(i+1)+" of "+Q.length+".";
+  f.querySelectorAll("fieldset")[i].scrollIntoView({behavior:"smooth",block:"center"});return}}
+ var tot=0,got=0,fixes=[];
+ Q.forEach(function(q,i){var v=parseFloat(f.querySelector('input[name="q'+i+'"]:checked').value);tot+=q[3];got+=q[3]*v;if(v<1)fixes.push({w:q[3],v:v,t:q[4],d:q[5]})});
+ var s=Math.round(got/tot*100);
+ var col=s>=70?"var(--good)":s>=40?"var(--mid)":"var(--bad)";
+ var band=s>=70?"Strong foundation":s>=40?"Visible, but losing calls":"Customers are finding someone else";
+ var r=document.getElementById("result");r.style.display="block";
+ document.getElementById("band").textContent=band;
+ var arc=document.getElementById("arc");arc.style.stroke=col;
+ document.getElementById("num").textContent=s;
+ fixes.sort(function(a,b){return b.w-a.w||a.v-b.v});
+ var lab={3:"High impact",2:"Medium impact",1:"Quick win"};
+ document.getElementById("fixsub").textContent=fixes.length?fixes.length+" thing"+(fixes.length>1?"s":"")+" to improve, most important first.":"";
+ document.getElementById("fixes").innerHTML=fixes.length?fixes.map(function(x){return '<div class="fix p'+x.w+'"><span class="tag">'+lab[x.w]+(x.v===0.5?" · check this one":"")+'</span><h3>'+x.t+'</h3><p>'+x.d+'</p></div>'}).join(""):"<p>Nothing to fix from this list. Your next step is to keep collecting reviews and publishing useful local pages.</p>";
+ r.scrollIntoView({behavior:"smooth",block:"start"});
+ setTimeout(function(){arc.style.strokeDashoffset=282.74*(1-s/100);document.getElementById("needle").style.transform="rotate("+(-90+s*1.8)+"deg)"},50);
+};
+</script>
+</body>
+</html>
