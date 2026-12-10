@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://tradeseocheck.com/sitemap.xml
+Sitemap: https://tradeseocheck.com/sitemap.txt
